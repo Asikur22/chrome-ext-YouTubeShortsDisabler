@@ -1,0 +1,22 @@
+/* Hide Shorts from Home page (Rich Shelf) */
+ytd-rich-shelf-renderer[is-shorts], 
+ytd-rich-shelf-renderer[title*="Shorts"],
+ytd-rich-shelf-renderer a[href*="/shorts/"] {
+  display: none !important;
+}
+
+/* Hide Shorts from Subscription/Search pages (Reel Shelf) */
+ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* Hide Shorts button in the Sidebar (Guide) */
+ytd-guide-entry-renderer a[title="Shorts"],
+ytd-mini-guide-entry-renderer a[title="Shorts"] {
+  display: none !important;
+}
+
+/* Additional cleanup for elements that might be Shorts related */
+ytd-video-renderer a[href*="/shorts/"] {
+    display: none !important;
+}

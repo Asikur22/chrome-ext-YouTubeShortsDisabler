@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Shorts Disabler",
+  "version": "1.0",
+  "description": "Hides YouTube Shorts and redirects Shorts URLs to the normal video player.",
+  "permissions": [
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+     "16": "icon.png",
+     "48": "icon.png",
+     "128": "icon.png"
+  }
+}
